@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en-US">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>WeeModel - Personal Contributions</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link href="weemodel.css" rel="stylesheet" type="text/css" />
+  </head>
+
+  <body>
+    <nav class="back-navigation" aria-label="Back navigation">
+      <a class="back-button" href="hci-project.html">
+        &lt;-- Back to Where I Came From
+      </a>
+    </nav>
+
+    <header class="blog-header">
+      <img src="assets/pinned-note.png" alt="" aria-hidden="true" />
+      <h1>my blog posts</h1>
+    </header>
+
+    <main class="blog-content">
+      <article class="blog-post">
+        <header class="post-header">
+          <h2>WeeModel - Personal Contributions</h2>
+          <time datetime="2026-10-21">October 21, 2026</time>
+        </header>
+
+        <section class="post-body" aria-labelledby="contributions-heading">
+          <h3 id="contributions-heading">Initial Thought Process</h3>
+          <p>
+            When this project was first introduced, I was honestly a little
+            lost. I am not an expert in 3D modelling, so how could I possibly
+            design a system that allows a novice to learn about 3D CAD from an
+            expert? However, I eventually realized that the focus of our project
+            was not necessarily 3D modelling itself, but rather how expertise
+            can be communicated to someone who is just starting out. It did not
+            matter what the subject was; what mattered was how we could make
+            learning more intuitive and engaging. I reflected on how I
+            personally approach learning. For me, understanding the basics is
+            essential before moving on to more complicated concepts. This became
+            one of the motivations behind our first lesson, which allows the
+            novice to explore the fundamentals of 3D modelling before attempting
+            more challenging tasks. Of course, the final direction of WeeModel
+            would not have been possible without our group's ideation sessions.
+            We explored several different ideas before arriving at our final
+            proof of concept. For a more detailed breakdown of our collaborative
+            design process, please refer to our design document. I will focus
+            here on my individual contributions, while acknowledging the ideas
+            and feedback that helped shape them along the way.
+          </p>
+          <div class="media-window-bar" aria-hidden="true">
+            <img src="assets/3-buttons.png" alt="" />
+          </div>
+          <div class="media-window-content">
+            <img
+              src="images/weemodel/sketch.png"
+              alt="My sketch that encapsulates basic idea."
+            />
+            <figcaption>
+              My sketch that encapsulates basic idea. Drew during final ideation session.
+            </figcaption>
+          </div>
+          <h3 id="contributions-heading">My Contributions During Planning</h3>
+          <p>
+            One thing I have learned throughout my software engineering degree
+            is the importance of planning ahead. I find that having a clearer
+            understanding of what needs to be accomplished makes the
+            implementation process much smoother. With our general concept
+            established, Teresa and I opened a blank Figma canvas and started
+            looking for inspiration on Pinterest. What inspired us? How did we
+            want WeeModel to look? More importantly, what requirements did we
+            need to satisfy? Although we already had a general direction, I
+            still felt that some aspects of our project requirements needed
+            clarification. To address this, I created a shared document where we
+            broke down the assignment requirements and discussed how each
+            section would be addressed. This document was not required for
+            submission, but it became a useful reference for our team. It helped
+            us clarify exactly what we were building, why we were building it,
+            and how each feature contributed to the overall experience. Some of
+            the ideas we developed during this process included the help button
+            and having the expert create puzzles for the novice. We also
+            explored the idea of recording the expert's movements so the novice
+            could revisit and learn from their demonstrations. We documented our
+            user stories, assumptions, and the different input controls for our
+            phone remote. This gave us a more concrete foundation to work from
+            before moving into the actual interface design.
+          </p>
+          <figure class="media-window">
+            <div class="media-window-bar" aria-hidden="true">
+              <img src="assets/3-buttons.png" alt="" />
+            </div>
+            <div class="media-window-content">
+              <img
+                src="images/weemodel/define-requirements.png"
+                alt="A project requirements document created during WeeModel planning."
+              />
+              <figcaption>
+                Our planning document outlining project requirements and ideas.
+              </figcaption>
+            </div>
+          </figure>
+          <h3 id="contributions-heading">Bring WeeModel to Life</h3>
+          <p>
+            Once we had a better understanding of our requirements, my group
+            member, Teresa and I began working on the Figma designs and overall
+            user interface. You can explore our designs here: WeeModel Figma. My
+            contributions to the initial designs included the main landing page
+            and the lesson selection page. I also explored a level start page,
+            which was eventually removed from our final design due to time
+            constraints. One of my main inspirations actually came from
+            childhood. Growing up, I used to share a Nintendo DS with my sisters
+            and loved inserting different game cartridges. I wanted to bring a
+            little bit of that nostalgia into WeeModel. The landing page was
+            designed to resemble a DS screen, while the following page used game
+            cartridges as a way to select different lessons. I thought this
+            would be a fun way to reinforce the playful, game-like nature of our
+            application while making lesson selection feel more interactive.
+          </p>
+          <figure class="media-window">
+            <div class="media-window-bar" aria-hidden="true">
+              <img src="assets/3-buttons.png" alt="" />
+            </div>
+            <div class="media-window-content">
+              <img
+                src="images/weemodel/weemodel-design.png"
+                alt="A project requirements document created during WeeModel planning."
+              />
+              <figcaption>
+                Includes some of the page designs I created on Figma.
+              </figcaption>
+            </div>
+          </figure>
+          <h3 id="contributions-heading">Starting Implementation</h3>
+          <p>
+            Once we reached a good point with our Figma designs, it was time to
+            start implementing them. I was responsible for implementing the main
+            landing page. Although we had planned out the different pages
+            beforehand, I felt there were still opportunities to refine certain
+            interactions and make the experience more intuitive. One particular
+            challenge was the phone controller. Since this was a proof of
+            concept, the phone did not actually function as an embodied input
+            device that could physically rotate the 3D cube. I wanted to find a
+            way to communicate the intended gyroscopic interaction without
+            requiring an actual phone connection. My solution was to introduce a
+            small popup window that visually tracks the user's keyboard inputs.
+            As the user presses different keys, the miniature phone rotates
+            alongside the input, with gyroscopic rings surrounding it to
+            reinforce the idea of movement. This allowed us to simulate the
+            intended phone interaction and give users a better understanding of
+            how the remote would work in a more complete implementation.
+          </p>
+          <div class="media-window-bar" aria-hidden="true">
+            <img src="assets/3-buttons.png" alt="" />
+          </div>
+          <div class="media-window-content">
+            <img
+              src="images/weemodel/moving-phone-gyroscope.gif"
+              alt="Phone visual pop-up."
+            />
+            <figcaption>Phone visual pop-up.</figcaption>
+          </div>
+          <h3 id="contributions-heading">Phone Controller Cheat Sheet</h3>
+          <p>
+            Another feature I wanted to introduce was a visual legend explaining
+            how the phone should be moved to control the 3D cube. Although the
+            interaction could be explored through trial and error, I thought a
+            visual reference would make the learning process easier,
+            particularly for someone who might not be familiar with gyroscopic
+            controls. I created an infographic illustrating the different
+            directions the phone could be tilted and how these movements
+            corresponded to the cube's rotation. I also incorporated feedback
+            from my teammates while developing the design to make sure the
+            instructions were clear and consistent with the rest of our
+            interface.
+          </p>
+          <div class="media-window-bar" aria-hidden="true">
+            <img src="assets/3-buttons.png" alt="" />
+          </div>
+          <div class="media-window-content">
+            <img
+              src="images/weemodel/phone-cheat-sheet.png"
+              alt="Phone visual pop-up."
+            />
+            <figcaption>Phone visual pop-up.</figcaption>
+          </div>
+        </section>
+      </article>
+    </main>
+
+    <footer class="footer">©Batool</footer>
+  </body>
+</html>

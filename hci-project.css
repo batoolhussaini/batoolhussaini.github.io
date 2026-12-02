@@ -45,6 +45,9 @@ body {
     padding: 0 30px;
     }
 
+.article {
+    margin-bottom: 40px; /* Adds 40px of space below each article */
+}
 */NAVIGATION/
 .navbar {
     text-align: center;
@@ -95,6 +98,7 @@ body {
     border: 3px outset #f7f2ff;
     background: #c4a9ce;
     box-shadow: 8px 8px 0 rgb(35 13 43 / 20%);
+    margin-bottom: 40px;
 }
 
 .window-header {
