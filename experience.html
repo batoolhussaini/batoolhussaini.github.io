@@ -1,60 +1,57 @@
 <!DOCTYPE html>
 <html lang="en-US">
-<script src="script.js"></script>
-<head>
-    <title> Experience </title>
-    <link href="style.css" rel="stylesheet" type="text/css">
-    <link href='https://fonts.googleapis.com/css?family=Bebas%20Neue' rel='stylesheet'>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Experience | Batool OS</title>
+    <link href="style.css" rel="stylesheet" type="text/css" />
+    <link href="os-shell.css" rel="stylesheet" type="text/css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Press+Start+2P&family=Poppins:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <script src="os-shell.js" defer></script>
     <style>
-    h1 {
-      font-family: 'Bebas Neue';font-size: 95px; text-align:center; color:rgb(26, 26, 27)
-    }
+      h1 {
+        /* font-family: "Bebas Neue"; */
+        /* font-size: clamp(2.5rem, 9vw, 95px);
+        text-align: center;
+        color: rgb(26, 26, 27); */
+      }
     </style>
-</head>
-<body style="background-color:rgba(168, 26, 61, 0.616);">
-    <h1> Experience </h1>
-  <nav class="navbar">
-        <div class="container">
-          <ul class="nav remove_bullets">
-          
-            <li>
-              <a href="index.html">About</a>
-            </li>
-            <li>
-              <a href="experience.html" class="active">Experience</a>
-            </li>
-            <li>
-                <a href="hci-project.html">HCI Projects</a>
-            </li>
-            <li>
-              <a href="project.html">Software Projects</a>
-            </li>
-            <li>
-                <a href="more.html">More</a>
-            </li>
-          </ul>
-        </div>
-  </nav>
-      
-   
-    <div class = "section">
-            <div class="section__item section__item--left" id="image_name">
-                <p>
-                    <img class= "img", src="https://i.kym-cdn.com/photos/images/facebook/001/406/751/271.jpg" width="300" alt="">
-                </p>
-                <h4> Batool Hussaini Syeda</h4>
-                <p>
-                  <a href="mailto:batool.hussainisyeda@ucalgary.ca">batool.hussainisyeda@ucalgary.ca</a>
-                </p>
-            </div>
-        
-            <div class="section__item section__item--right" id="image_name">
-                <div id="maincontent"> 
-  
-                    </div>
-            </div>
-    </div>
-<!-- Footer -->
-<div class="footer">
-    <h2 style="font-size:15px"> ©Batool Hussaini Syeda</h2>
-  </div>
+  </head>
+  <body class="os-shell">
+    <header class="os-header">
+      <div class="os-brand">
+        <img src="assets/experience-icon.png" alt="" />
+        <span>BATOOL OS</span>
+      </div>
+      <time class="os-clock" aria-label="Current time"></time>
+    </header>
+
+    <nav class="os-navbar" aria-label="Main navigation">
+      <ul class="os-nav">
+        <li><a href="index.html">About</a></li>
+        <li><a href="experience.html" aria-current="page">Experience</a></li>
+        <li><a href="hci-project.html">HCI Projects</a></li>
+        <li><a href="project.html">Software Projects</a></li>
+        <!-- <li><a href="more.html">More</a></li> -->
+      </ul>
+    </nav>
+
+    <main class="experience-main">
+      <h1>Experience</h1>
+      <div class="section">
+
+
+
+      </div>
+    </main>
+
+    <footer class="os-taskbar">
+      <a class="start-button" href="index.html" aria-label="Go to the About page">
+        <img src="assets/Start.png" alt="Start" />
+      </a>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,140 @@
+.os-shell {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.os-shell > main {
+    flex: 1;
+}
+
+.os-header {
+    min-height: 58px;
+    padding: 8px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    color: #fff;
+    background: linear-gradient(90deg, #4d3f81, #8062a4);
+    border-bottom: 3px solid #392e60;
+}
+
+.os-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-family: "Press Start 2P", cursive;
+    font-size: clamp(12px, 2vw, 18px);
+}
+
+.os-brand img {
+    width: 34px;
+    height: 34px;
+    object-fit: contain;
+    image-rendering: pixelated;
+}
+
+.os-clock {
+    padding: 8px 12px;
+    color: #24152d;
+    background: #f0ebfd;
+    border: 2px inset #fff;
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+}
+
+.os-navbar {
+    font-family: "Press Start 2P", cursive;
+    min-height: 60px;
+    padding: 0 12px;
+    display: flex;
+    align-items: center;
+    background: #9792a8;
+    border-bottom: 2px solid #392e60;
+}
+
+.os-nav {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.os-nav li {
+    margin: 0;
+}
+
+.os-nav a {
+    display: block;
+    padding: 18px 14px;
+    color: #fff;
+    font-size: 17px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.os-nav a:hover,
+.os-nav a:focus-visible {
+    background: #8062a4;
+}
+
+.os-nav a[aria-current="page"] {
+    background: #392e60;
+}
+
+.os-taskbar {
+    min-height: 40px;
+    padding: 7px 10px;
+    display: flex;
+    align-items: center;
+    background: #c4a9ce;
+    border-top: 3px solid #f7f2ff;
+    box-shadow: 0 -2px 0 #8062a4;
+}
+
+.start-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.start-button img {
+    display: block;
+    width: 76px;
+    height: auto;
+    image-rendering: pixelated;
+}
+
+@media screen and (max-width: 760px) {
+    .os-navbar {
+        padding: 0 8px;
+    }
+
+    .os-nav a {
+        padding: 14px 12px;
+        font-size: 15px;
+    }
+}
+
+@media screen and (max-width: 420px) {
+    .os-header {
+        padding: 8px 12px;
+    }
+
+    .os-brand {
+        gap: 8px;
+    }
+
+    .os-brand img {
+        width: 28px;
+        height: 28px;
+    }
+
+    .os-clock {
+        padding: 6px 8px;
+        font-size: 0.8rem;
+    }
+}
