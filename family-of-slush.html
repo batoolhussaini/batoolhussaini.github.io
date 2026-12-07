@@ -6,128 +6,36 @@
 
     <title>Family of Slush - Personal Contributions</title>
 
-    <link href="hci-project.css" rel="stylesheet" type="text/css" />
-
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css?family=Bebas%20Neue"
+      href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
-
-    <style>
-      h1 {
-        font-family: "Bebas Neue";
-        font-size: clamp(2.5rem, 9vw, 95px);
-        text-align: center;
-        color: rgb(26, 26, 27);
-      }
-
-      /* Page content */
-      .contributions {
-        max-width: 1100px;
-        margin: 0 auto;
-        padding: 20px;
-      }
-
-      .contribution-section {
-        margin: 60px 0;
-      }
-
-      .contribution-section h2 {
-        font-size: 2rem;
-        margin-bottom: 15px;
-      }
-
-      .contribution-section h3 {
-        font-size: 1.4rem;
-        margin-top: 30px;
-      }
-
-      .contribution-section p {
-        line-height: 1.7;
-        max-width: 850px;
-      }
-
-      /* Image galleries */
-      .image-gallery {
-        display: grid;
-        grid-template-columns: repeat(4, minmax(0, 1fr));
-        gap: 15px;
-        margin: 25px 0;
-      }
-
-      .image-gallery.two-columns {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-      }
-
-      .image-gallery figure {
-        margin: 0;
-      }
-
-      .image-gallery img {
-        display: block;
-        width: 100%;
-        height: auto;
-        object-fit: contain;
-      }
-
-      .image-gallery figcaption {
-        margin-top: 10px;
-        font-size: 0.9rem;
-        line-height: 1.5;
-      }
-
-      .image-placeholder {
-        min-height: 180px;
-        padding: 15px;
-        border: 2px dashed #888;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        text-align: center;
-      }
-
-      /* Individual design details */
-      .design-details {
-        margin: 25px 0;
-      }
-
-      .design-details ul {
-        line-height: 1.8;
-        padding-left: 25px;
-      }
-
-      .section-divider {
-        margin: 50px 0;
-        border: 0;
-        border-top: 2px dashed #888;
-      }
-
-      @media (max-width: 700px) {
-        .image-gallery {
-          grid-template-columns: repeat(2, minmax(0, 1fr));
-        }
-
-        .image-gallery.two-columns {
-          grid-template-columns: 1fr;
-        }
-      }
-
-      @media (max-width: 400px) {
-        .image-gallery {
-          grid-template-columns: 1fr;
-        }
-      }
-    </style>
+    <link href="weemodel.css" rel="stylesheet" type="text/css" />
+    <link href="family-of-slush.css" rel="stylesheet" type="text/css" />
   </head>
 
   <body>
-    <h1>Family of Slush - Personal Contributions</h1>
+    <nav class="back-navigation" aria-label="Back navigation">
+      <a class="back-button" href="hci-project.html">&lt;-- Back</a>
+    </nav>
 
-    <main class="contributions">
-      <p>Please note that this page would also ideally get a makeover.</p>
+    <header class="blog-header">
+      <img src="assets/pinned-note.png" alt="" aria-hidden="true" />
+      <h1>my blog posts</h1>
+    </header>
+
+    <main class="blog-content">
+      <article class="blog-post">
+        <header class="post-header">
+          <h2>Family of Slush - Personal Contributions</h2>
+        </header>
+
+        <div class="post-body">
       <!-- Introduction -->
       <section class="contribution-section">
-        <h2>My Contributions</h2>
+        <h3>My Contributions</h3>
 
         <p>
           This page will walk through my contributions to the "Family of Slush"
@@ -141,11 +49,9 @@
         </p>
       </section>
 
-      <hr class="section-divider" />
-
       <!-- Section 1: General project ideation -->
       <section class="contribution-section">
-        <h2>01. Early Ideation and Project Concept</h2>
+        <h3>01. Early Ideation and Project Concept</h3>
 
         <p>
           I created a series of initial sketches to explore how the different
@@ -168,7 +74,7 @@
           relationship between each button and its corresponding interaction.
         </p>
 
-        <h3>Initial Sketches</h3>
+        <h4>Initial Sketches</h4>
 
         <div class="image-gallery">
           <figure>
@@ -230,11 +136,9 @@
         </p> -->
       </section>
 
-      <hr class="section-divider" />
-
       <!-- Section 3: Juice cup -->
       <section class="contribution-section">
-        <h2>02. Juice Cup and Visual Design</h2>
+        <h3>02. Juice Cup and Visual Design</h3>
 
         <p>
           In addition to my individual button, I worked on visual elements that
@@ -243,7 +147,7 @@
           the visual representation of the final juice mixture.
         </p>
 
-        <h3>Juice Cup Design</h3>
+        <h4>Juice Cup Design</h4>
 
         <p>
           The cup serves as a visual container for the selected flavours,
@@ -269,7 +173,7 @@
           </figure>
         </div>
 
-        <h3>Notepad and Descriptions</h3>
+        <h4>Notepad and Descriptions</h4>
 
         <p>
           I also contributed to the notepad design used to present descriptions
@@ -302,11 +206,9 @@
         <!-- Add the relevant GitHub link or code reference here. -->
       </section>
 
-      <hr class="section-divider" />
-
       <!-- Section 4: Juice layer implementation -->
       <section class="contribution-section">
-        <h2>03. Implementing the Juice Layers</h2>
+        <h3>03. Implementing the Juice Layers</h3>
 
         <p>
           One of my implementation tasks involved developing the visual
@@ -315,7 +217,7 @@
           that would fit the project's visual style.
         </p>
 
-        <h3>Initial Prototype</h3>
+        <h4>Initial Prototype</h4>
 
         <p>
           I first created a prototype to validate the pouring concept. This
@@ -323,7 +225,7 @@
           before developing a version that better matched the overall interface.
         </p>
 
-        <figure>
+        <figure class="image-window">
           <img
             src="images/juice-pour-prototype.png"
             alt="Initial prototype exploring the juice pouring concept"
@@ -334,7 +236,7 @@
           </figcaption>
         </figure>
 
-        <h3>Refining the Juice Layers</h3>
+        <h4>Refining the Juice Layers</h4>
 
         <p>
           After the initial prototype, I developed a more tailored
@@ -350,7 +252,7 @@
           the interface.
         </p>
 
-        <figure>
+        <figure class="image-window">
           <img
             src="images/juice-layers-final.png"
             alt="Final artwork for the layered juice mixture"
@@ -361,7 +263,7 @@
           </figcaption>
         </figure>
 
-        <h3>Connecting the Artwork to the Interaction</h3>
+        <h4>Connecting the Artwork to the Interaction</h4>
 
         <p>
           The visual artwork was only one part of the implementation. The
@@ -377,11 +279,9 @@
 
       </section>
 
-      <hr class="section-divider" />
-
       <!-- Section 4: Personal fruit button -->
       <section class="contribution-section">
-        <h2>04. Individual Button Design: Watermelon Blast</h2>
+        <h3>04. Individual Button Design: Watermelon Blast</h3>
 
         <p>
           My individual button, Watermelon Blast, was designed to represent
@@ -404,7 +304,7 @@
           qualities while remaining visually cohesive.
         </p>
 
-        <h3>From Sketches to Design</h3>
+        <h4>From Sketches to Design</h4>
 
         <p>
           I created four sketches to explore how the watermelon could be
@@ -451,7 +351,7 @@
           </figure>
         </div>
 
-        <h3>Final Button Design</h3>
+        <h4>Final Button Design</h4>
 
         <p>
           For the final design, I incorporated several interactive details to
@@ -489,7 +389,7 @@
           </figure>
         </div>
 
-        <h3>Connecting Design to Personality</h3>
+        <h4>Connecting Design to Personality</h4>
 
         <p>
           The design was also an opportunity to translate personal
@@ -552,11 +452,10 @@
           </ul>
         </div>
       </section>
+        </div>
+      </article>
     </main>
 
-    <!-- Footer -->
-    <div class="footer">
-      <h2 style="font-size: 15px">©Batool</h2>
-    </div>
+    <footer class="footer">©Batool</footer>
   </body>
 </html>
