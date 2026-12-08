@@ -8,8 +8,8 @@
 
 body {
     background-image: url('assets/Clouds.png');
-    background-size: cover;       /* Scales image to fill the entire area */
-    background-position: center;  /* Keeps the center of the image visible */
+    background-size: cover;       
+    background-position: center;  
     background-repeat: no-repeat; 
     /* background-repeat: repeat; */
 
@@ -255,5 +255,157 @@ body {
 @media screen and (max-width: 420px) {
     .about-main {
         padding: 20px 10px;
+    }
+}
+
+.about-window {
+    max-width: 960px;
+    margin: 0 auto;
+}
+
+.about-window .about-browser-bar {
+    min-height: 38px;
+    padding: 6px 12px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #25232a;
+    background: #d7d4dc;
+    border-bottom: 2px solid #aaa5b2;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 0.85rem;
+}
+
+.about-window .about-browser-label {
+    flex: 0 0 auto;
+    color: #4a4650;
+    font-weight: 700;
+}
+
+.about-window .about-browser-bar code {
+    min-width: 0;
+    overflow: hidden;
+    padding: 4px 8px;
+    border: 1px inset #fff;
+    background: #fff;
+    font: inherit;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.about-window .about-content {
+    display: block;
+    height: min(58vh, 620px);
+    min-height: 320px;
+    margin: 0;
+    padding: 22px;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    border: 2px inset #fff;
+    background: #e8e6ed;
+    scrollbar-color: #8062a4 #d7d4dc;
+}
+
+.about-window .about-content:focus-visible {
+    outline: 3px solid #4d3f81;
+    outline-offset: -5px;
+}
+
+.about-window .about-copy {
+    max-width: 850px;
+    margin: 0 auto;
+    color: #28252c;
+    font-family: Verdana, Arial, sans-serif;
+    line-height: 1.65;
+}
+
+.about-window .about-copy h2 {
+    margin: 0 0 4px;
+    color: #3e2854;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(1.35rem, 3vw, 1.8rem);
+}
+
+.about-window .about-last-online {
+    margin-bottom: 16px;
+    color: #625a69;
+    font-family: "Courier New", monospace;
+    font-size: 0.85rem;
+}
+
+.about-window .about-blurb {
+    margin: 16px 0;
+    padding: 16px;
+    border: 2px solid #222;
+    background: #fff;
+    line-height: 1.7;
+}
+
+.about-window .about-blurb strong {
+    color: #3e2854;
+    font-family: Verdana, Arial, sans-serif;
+}
+
+.about-window .about-intro {
+    margin: 16px 0;
+}
+
+.about-window .about-section-title {
+    margin: 22px 0 8px;
+    color: #3e2854;
+    font-family: "Trebuchet MS", Arial, sans-serif;
+    font-size: 1.15rem;
+}
+
+.about-window .about-interests {
+    margin: 0;
+    padding-left: 24px;
+}
+
+.about-window .about-interests li {
+    margin: 5px 0;
+}
+
+.about-window .about-ad-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+}
+
+.about-window .about-ad {
+    min-width: 0;
+    margin: 0;
+    padding: 8px;
+    border: 1px solid #28252c;
+    background: #fff;
+    box-shadow: 3px 3px 0 rgb(35 13 43 / 18%);
+}
+
+.about-window .about-ad img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.about-window .about-ad figcaption {
+    margin-top: 6px;
+    color: #625a69;
+    font-family: "Trebuchet MS", Arial, sans-serif;
+    font-size: 0.8rem;
+    text-align: center;
+}
+
+.about-window .about-credit {
+    margin: 20px 0 0;
+    font-size: 0.9rem;
+}
+
+@media screen and (max-width: 560px) {
+    .about-window .about-content {
+        padding: 14px;
+    }
+
+    .about-window .about-ad-grid {
+        grid-template-columns: 1fr;
     }
 }

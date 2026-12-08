@@ -8,9 +8,9 @@
 
 body {
     background-image: url(assets/Clouds.png);
-    background-size: cover;       /* Scales image to fill the entire area */
-    background-position: center;  /* Keeps the center of the image visible */
-    background-repeat: no-repeat; /* Prevents tiling if the image loads slowly */
+    background-size: cover;       
+    background-position: center;  
+    background-repeat: no-repeat; 
     font-family: 'Poppins', sans-serif;
 }
 
